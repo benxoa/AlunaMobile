@@ -1,0 +1,828 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Aluna Privacy Policy and Terms of Service." />
+  <title>Privacy Policy & Terms of Service | Aluna</title>
+
+  <style>
+    :root {
+      --bg: #f7f7f9;
+      --surface: #ffffff;
+      --surface-soft: #fbfbfc;
+      --text: #19191d;
+      --muted: #6f7079;
+      --border: #e5e5ea;
+      --accent: #e9436b;
+      --accent-soft: #fff0f4;
+      --shadow: 0 18px 55px rgba(30, 31, 38, 0.07);
+      --radius-lg: 28px;
+      --radius-md: 18px;
+      --max-width: 1080px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background:
+        radial-gradient(circle at top right, rgba(233, 67, 107, 0.08), transparent 32rem),
+        var(--bg);
+      color: var(--text);
+      font-family:
+        -apple-system,
+        BlinkMacSystemFont,
+        "SF Pro Display",
+        "SF Pro Text",
+        "Segoe UI",
+        Helvetica,
+        Arial,
+        sans-serif;
+      font-size: 16px;
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      border-bottom: 1px solid rgba(229, 229, 234, 0.9);
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+    }
+
+    .header-inner {
+      width: min(calc(100% - 32px), var(--max-width));
+      margin: 0 auto;
+      min-height: 72px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      color: var(--text);
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+    }
+
+    .brand:hover {
+      text-decoration: none;
+    }
+
+    .brand-mark {
+      width: 38px;
+      height: 38px;
+      display: grid;
+      place-items: center;
+      border-radius: 13px;
+      background: var(--accent);
+      color: #fff;
+      box-shadow: 0 8px 20px rgba(233, 67, 107, 0.24);
+      font-size: 18px;
+      font-weight: 800;
+    }
+
+    .top-nav {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .top-nav a {
+      padding: 9px 14px;
+      border-radius: 999px;
+      color: var(--muted);
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .top-nav a:hover {
+      background: var(--accent-soft);
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .hero {
+      width: min(calc(100% - 32px), var(--max-width));
+      margin: 0 auto;
+      padding: 76px 0 34px;
+      text-align: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 16px;
+      padding: 8px 13px;
+      border: 1px solid #ffd6e0;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+    }
+
+    .hero h1 {
+      max-width: 760px;
+      margin: 0 auto 18px;
+      font-size: clamp(38px, 7vw, 68px);
+      line-height: 1.02;
+      letter-spacing: -0.055em;
+    }
+
+    .hero p {
+      max-width: 720px;
+      margin: 0 auto;
+      color: var(--muted);
+      font-size: 18px;
+    }
+
+    .updated {
+      display: inline-block;
+      margin-top: 20px;
+      color: #8a8b94;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .page-shell {
+      width: min(calc(100% - 32px), var(--max-width));
+      margin: 0 auto 80px;
+      display: grid;
+      grid-template-columns: 240px minmax(0, 1fr);
+      gap: 28px;
+      align-items: start;
+    }
+
+    .side-nav {
+      position: sticky;
+      top: 94px;
+      padding: 18px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      background: rgba(255, 255, 255, 0.92);
+      box-shadow: 0 12px 35px rgba(30, 31, 38, 0.05);
+    }
+
+    .side-nav strong {
+      display: block;
+      margin: 0 0 10px;
+      font-size: 13px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .side-nav a {
+      display: block;
+      margin-top: 4px;
+      padding: 10px 12px;
+      border-radius: 12px;
+      color: var(--muted);
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .side-nav a:hover {
+      background: var(--accent-soft);
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .document-stack {
+      display: grid;
+      gap: 28px;
+    }
+
+    .legal-card {
+      overflow: hidden;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      background: var(--surface);
+      box-shadow: var(--shadow);
+    }
+
+    .card-heading {
+      padding: 34px 38px 28px;
+      border-bottom: 1px solid var(--border);
+      background:
+        linear-gradient(135deg, rgba(233, 67, 107, 0.08), transparent 55%),
+        var(--surface-soft);
+    }
+
+    .card-heading h2 {
+      margin: 0 0 8px;
+      font-size: clamp(30px, 5vw, 44px);
+      line-height: 1.1;
+      letter-spacing: -0.04em;
+    }
+
+    .card-heading p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .legal-content {
+      padding: 10px 38px 42px;
+    }
+
+    .legal-section {
+      padding-top: 30px;
+      scroll-margin-top: 105px;
+    }
+
+    .legal-section + .legal-section {
+      margin-top: 26px;
+      border-top: 1px solid var(--border);
+    }
+
+    .legal-section h3 {
+      margin: 0 0 12px;
+      font-size: 22px;
+      line-height: 1.3;
+      letter-spacing: -0.025em;
+    }
+
+    .legal-section p {
+      margin: 0 0 14px;
+      color: #3c3d44;
+    }
+
+    .legal-section ul {
+      margin: 12px 0 0;
+      padding-left: 22px;
+      color: #3c3d44;
+    }
+
+    .legal-section li + li {
+      margin-top: 8px;
+    }
+
+    .notice {
+      margin: 24px 0 2px;
+      padding: 18px 20px;
+      border: 1px solid #ffd2dd;
+      border-radius: 16px;
+      background: var(--accent-soft);
+      color: #5d2635;
+    }
+
+    .notice strong {
+      color: #37111c;
+    }
+
+    .contact-box {
+      margin-top: 18px;
+      padding: 22px;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      background: var(--surface-soft);
+    }
+
+    .contact-box p {
+      margin: 4px 0;
+    }
+
+    .placeholder {
+      display: inline-block;
+      padding: 0 6px;
+      border-radius: 6px;
+      background: #fff2b8;
+      color: #5c4b00;
+      font-weight: 700;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      background: #fff;
+    }
+
+    .footer-inner {
+      width: min(calc(100% - 32px), var(--max-width));
+      margin: 0 auto;
+      padding: 26px 0;
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    @media (max-width: 850px) {
+      .page-shell {
+        grid-template-columns: 1fr;
+      }
+
+      .side-nav {
+        position: static;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .side-nav strong {
+        grid-column: 1 / -1;
+      }
+    }
+
+    @media (max-width: 620px) {
+      .header-inner {
+        min-height: 64px;
+      }
+
+      .top-nav {
+        display: none;
+      }
+
+      .hero {
+        padding-top: 54px;
+      }
+
+      .hero p {
+        font-size: 16px;
+      }
+
+      .side-nav {
+        grid-template-columns: 1fr;
+      }
+
+      .card-heading,
+      .legal-content {
+        padding-left: 22px;
+        padding-right: 22px;
+      }
+
+      .footer-inner {
+        flex-direction: column;
+      }
+    }
+
+    @media print {
+      body {
+        background: #fff;
+      }
+
+      .site-header,
+      .side-nav,
+      footer {
+        display: none;
+      }
+
+      .hero {
+        padding: 20px 0;
+      }
+
+      .page-shell {
+        display: block;
+        width: 100%;
+        margin: 0;
+      }
+
+      .legal-card {
+        break-inside: avoid;
+        box-shadow: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="Aluna legal page">
+        <span class="brand-mark">A</span>
+        <span>Aluna</span>
+      </a>
+
+      <nav class="top-nav" aria-label="Legal navigation">
+        <a href="#privacy">Privacy Policy</a>
+        <a href="#terms">Terms of Service</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <span class="eyebrow">Legal information</span>
+      <h1>Privacy Policy &amp; Terms of Service</h1>
+      <p>
+        This page explains how Aluna handles personal information and the rules
+        that apply when you use the app.
+      </p>
+      <span class="updated">Last updated: July 17, 2026</span>
+    </section>
+
+    <div class="page-shell">
+      <aside class="side-nav" aria-label="On this page">
+        <strong>On this page</strong>
+        <a href="#privacy">Privacy Policy</a>
+        <a href="#privacy-data">Information we collect</a>
+        <a href="#privacy-use">How we use information</a>
+        <a href="#privacy-rights">Your rights</a>
+        <a href="#terms">Terms of Service</a>
+        <a href="#terms-health">Health disclaimer</a>
+        <a href="#terms-use">Acceptable use</a>
+        <a href="#contact">Contact</a>
+      </aside>
+
+      <div class="document-stack">
+        <article class="legal-card" id="privacy">
+          <header class="card-heading">
+            <h2>Privacy Policy</h2>
+            <p>How Aluna collects, uses, protects, and shares information.</p>
+          </header>
+
+          <div class="legal-content">
+            <section class="legal-section">
+              <h3>1. Overview</h3>
+              <p>
+                This Privacy Policy applies to the Aluna mobile application,
+                related websites, widgets, and services. By using Aluna, you
+                acknowledge the practices described in this policy.
+              </p>
+              <p>
+                Aluna is designed to help users track nutrition, calories,
+                macronutrients, meals, and related wellness information. Aluna
+                does not sell personal information.
+              </p>
+            </section>
+
+            <section class="legal-section" id="privacy-data">
+              <h3>2. Information We Collect</h3>
+              <p>Depending on the features you use, we may collect:</p>
+              <ul>
+                <li>
+                  <strong>Account information:</strong> such as your name,
+                  email address, authentication details, and profile settings.
+                </li>
+                <li>
+                  <strong>Nutrition and wellness data:</strong> including meals,
+                  calories, macronutrients, goals, weight entries, hydration,
+                  activity information, and other data you choose to enter.
+                </li>
+                <li>
+                  <strong>Camera and barcode data:</strong> when you use food
+                  scanning or barcode scanning. Camera access is used only when
+                  you activate these features.
+                </li>
+                <li>
+                  <strong>Device and usage information:</strong> such as device
+                  type, operating system, app version, crash diagnostics,
+                  feature interactions, and performance data.
+                </li>
+                <li>
+                  <strong>Purchase information:</strong> subscription status,
+                  transaction identifiers, and purchase history provided by the
+                  App Store or another payment provider. We do not receive your
+                  full payment-card details.
+                </li>
+                <li>
+                  <strong>Support communications:</strong> information you send
+                  when contacting customer support.
+                </li>
+              </ul>
+            </section>
+
+            <section class="legal-section" id="privacy-use">
+              <h3>3. How We Use Information</h3>
+              <p>We may use information to:</p>
+              <ul>
+                <li>Provide, maintain, personalize, and improve Aluna.</li>
+                <li>Calculate and display nutrition and progress information.</li>
+                <li>Process food images and barcode scans requested by you.</li>
+                <li>Sync your data across supported devices.</li>
+                <li>Manage subscriptions and verify purchases.</li>
+                <li>Respond to support requests and service messages.</li>
+                <li>Detect fraud, abuse, security incidents, and technical problems.</li>
+                <li>Comply with legal obligations and enforce our agreements.</li>
+              </ul>
+            </section>
+
+            <section class="legal-section">
+              <h3>4. App Permissions</h3>
+              <p>
+                Aluna may request access to your camera, photo library,
+                notifications, health data, or other device features. Permission
+                is requested only when needed for a feature. You may manage
+                permissions in your device settings, although disabling them
+                may limit certain functionality.
+              </p>
+            </section>
+
+            <section class="legal-section">
+              <h3>5. Health Data</h3>
+              <p>
+                Where supported, Aluna may connect with Apple Health or other
+                health platforms only after you grant permission. Health data
+                is used to provide features you request and is not used for
+                advertising. We do not sell health information.
+              </p>
+            </section>
+
+            <section class="legal-section">
+              <h3>6. How We Share Information</h3>
+              <p>
+                We may share limited information with service providers that
+                help us operate Aluna, such as cloud hosting, authentication,
+                analytics, crash reporting, customer support, and subscription
+                management providers. These providers may process information
+                only for contracted business purposes.
+              </p>
+              <p>
+                We may also disclose information where required by law, to
+                protect rights or safety, in connection with a business
+                reorganization, or with your consent.
+              </p>
+            </section>
+
+            <section class="legal-section">
+              <h3>7. Data Storage and Retention</h3>
+              <p>
+                We retain information for as long as reasonably necessary to
+                provide Aluna, meet legal requirements, resolve disputes, and
+                enforce agreements. Retention periods may vary based on the
+                type of data and your account status.
+              </p>
+            </section>
+
+            <section class="legal-section">
+              <h3>8. Data Security</h3>
+              <p>
+                We use reasonable administrative, technical, and organizational
+                safeguards intended to protect information. However, no
+                electronic transmission or storage system can be guaranteed to
+                be completely secure.
+              </p>
+            </section>
+
+            <section class="legal-section" id="privacy-rights">
+              <h3>9. Your Choices and Rights</h3>
+              <p>
+                Depending on your location, you may have the right to access,
+                correct, delete, export, or restrict certain uses of your
+                personal information. You may also withdraw permissions through
+                your device settings.
+              </p>
+              <p>
+                To submit a privacy request, contact us using the details below.
+                We may need to verify your identity before completing a request.
+              </p>
+            </section>
+
+            <section class="legal-section">
+              <h3>10. Children’s Privacy</h3>
+              <p>
+                Aluna is not directed to children under 13, or the minimum legal
+                age required in the user’s country. We do not knowingly collect
+                personal information from children without appropriate
+                authorization.
+              </p>
+            </section>
+
+            <section class="legal-section">
+              <h3>11. International Data Transfers</h3>
+              <p>
+                Information may be processed in countries other than your own.
+                Where required, we use appropriate safeguards for international
+                data transfers.
+              </p>
+            </section>
+
+            <section class="legal-section">
+              <h3>12. Changes to This Policy</h3>
+              <p>
+                We may update this Privacy Policy periodically. The revised
+                version will be posted on this page with a new “Last updated”
+                date. Material changes may also be communicated through the app.
+              </p>
+            </section>
+          </div>
+        </article>
+
+        <article class="legal-card" id="terms">
+          <header class="card-heading">
+            <h2>Terms of Service</h2>
+            <p>The rules and conditions that govern your use of Aluna.</p>
+          </header>
+
+          <div class="legal-content">
+            <section class="legal-section">
+              <h3>1. Acceptance of Terms</h3>
+              <p>
+                By downloading, accessing, or using Aluna, you agree to these
+                Terms of Service. If you do not agree, do not use Aluna.
+              </p>
+            </section>
+
+            <section class="legal-section">
+              <h3>2. Eligibility</h3>
+              <p>
+                You must be legally capable of entering into a binding agreement
+                in your jurisdiction. If you use Aluna on behalf of an
+                organization, you represent that you have authority to bind that
+                organization.
+              </p>
+            </section>
+
+            <section class="legal-section" id="terms-health">
+              <h3>3. Health and Nutrition Disclaimer</h3>
+              <div class="notice">
+                <strong>Aluna is not a medical service.</strong> Information,
+                calorie estimates, nutrition calculations, meal analysis, and
+                recommendations are provided for general informational and
+                wellness purposes only. They are not medical advice, diagnosis,
+                or treatment.
+              </div>
+              <p>
+                Always consult a qualified healthcare professional before making
+                significant dietary, exercise, medication, or health-related
+                decisions, particularly if you have a medical condition, are
+                pregnant, or have specific dietary requirements.
+              </p>
+              <p>
+                Food recognition, barcode databases, serving sizes, and
+                nutrition values may be incomplete or inaccurate. You are
+                responsible for reviewing information before relying on it.
+              </p>
+            </section>
+
+            <section class="legal-section">
+              <h3>4. Accounts and Security</h3>
+              <p>
+                You are responsible for maintaining the confidentiality of your
+                account credentials and for activity performed through your
+                account. Notify us promptly if you suspect unauthorized access.
+              </p>
+            </section>
+
+            <section class="legal-section">
+              <h3>5. Subscriptions and Purchases</h3>
+              <p>
+                Some features may require a paid subscription. Prices, billing
+                periods, free trials, renewal terms, and available features are
+                shown before purchase.
+              </p>
+              <p>
+                Subscriptions purchased through Apple or another platform are
+                billed and managed by that platform. Unless cancelled before
+                renewal, subscriptions may renew automatically. Refunds are
+                subject to the payment platform’s policies and applicable law.
+              </p>
+            </section>
+
+            <section class="legal-section" id="terms-use">
+              <h3>6. Acceptable Use</h3>
+              <p>You agree not to:</p>
+              <ul>
+                <li>Use Aluna for unlawful, harmful, or fraudulent purposes.</li>
+                <li>Attempt to access another user’s account or private data.</li>
+                <li>Interfere with the operation, security, or performance of Aluna.</li>
+                <li>Reverse engineer or copy the service except where permitted by law.</li>
+                <li>Upload malicious code or content that infringes another person’s rights.</li>
+                <li>Use automated systems to scrape or overload the service.</li>
+              </ul>
+            </section>
+
+            <section class="legal-section">
+              <h3>7. Your Content</h3>
+              <p>
+                You retain ownership of information and content you submit to
+                Aluna. You grant us a limited license to host, process, display,
+                and transmit that content only as necessary to operate and
+                improve the service.
+              </p>
+            </section>
+
+            <section class="legal-section">
+              <h3>8. Intellectual Property</h3>
+              <p>
+                Aluna, including its software, design, branding, text, graphics,
+                and features, is owned by or licensed to us and is protected by
+                intellectual property laws. No rights are granted except the
+                limited right to use the service under these Terms.
+              </p>
+            </section>
+
+            <section class="legal-section">
+              <h3>9. Third-Party Services</h3>
+              <p>
+                Aluna may rely on or link to third-party services. We are not
+                responsible for third-party content, availability, security, or
+                privacy practices. Your use of third-party services may be
+                governed by separate terms.
+              </p>
+            </section>
+
+            <section class="legal-section">
+              <h3>10. Suspension and Termination</h3>
+              <p>
+                We may suspend or terminate access if you violate these Terms,
+                create security or legal risk, fail to pay applicable fees, or
+                misuse Aluna. You may stop using Aluna at any time and request
+                account deletion where available.
+              </p>
+            </section>
+
+            <section class="legal-section">
+              <h3>11. Disclaimer of Warranties</h3>
+              <p>
+                To the extent permitted by law, Aluna is provided “as is” and
+                “as available.” We do not guarantee uninterrupted operation,
+                error-free results, complete food data, or that nutrition
+                estimates will meet your specific needs.
+              </p>
+            </section>
+
+            <section class="legal-section">
+              <h3>12. Limitation of Liability</h3>
+              <p>
+                To the maximum extent permitted by law, Aluna and its owners,
+                affiliates, employees, and service providers will not be liable
+                for indirect, incidental, special, consequential, or punitive
+                damages, loss of data, loss of profits, or health decisions made
+                in reliance on the service.
+              </p>
+            </section>
+
+            <section class="legal-section">
+              <h3>13. Indemnification</h3>
+              <p>
+                To the extent permitted by law, you agree to indemnify and hold
+                harmless Aluna and its affiliates from claims, liabilities, and
+                expenses arising from your misuse of the service, your content,
+                or your violation of these Terms.
+              </p>
+            </section>
+
+            <section class="legal-section">
+              <h3>14. Governing Law</h3>
+              <p>
+                These Terms are governed by the laws of
+                <span class="placeholder">[Your Country/State]</span>, without
+                regard to conflict-of-law principles. Any mandatory consumer
+                protections available in your place of residence remain
+                unaffected.
+              </p>
+            </section>
+
+            <section class="legal-section">
+              <h3>15. Changes to These Terms</h3>
+              <p>
+                We may update these Terms periodically. Continued use of Aluna
+                after updated Terms become effective constitutes acceptance of
+                the revised Terms, where permitted by law.
+              </p>
+            </section>
+
+            <section class="legal-section" id="contact">
+              <h3>16. Contact Us</h3>
+              <p>
+                For privacy questions, legal requests, or support, contact:
+              </p>
+
+              <div class="contact-box">
+                <p><strong>Company:</strong> <span class="placeholder">[Your Legal Company Name]</span></p>
+                <p><strong>Email:</strong> <span class="placeholder">[support@yourdomain.com]</span></p>
+                <p><strong>Address:</strong> <span class="placeholder">[Your Business Address]</span></p>
+              </div>
+            </section>
+          </div>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <span>© 2026 Aluna. All rights reserved.</span>
+      <span>Privacy Policy · Terms of Service</span>
+    </div>
+  </footer>
+</body>
+</html>
